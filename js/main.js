@@ -66,7 +66,7 @@
             <div class="col-lg-5 px-5 text-end">
                 <div class="h-100 d-inline-flex align-items-center me-4">
                     <small class="fa fa-envelope text-primary me-2"></small>
-                    <a href="mailto:info@edudevcentre.com" class="text-light"><small>info@edudevcentre.com</small></a>
+                    <a href="mailto:edudevgh@gmail.com" class="text-light"><small>edudevgh@gmail.com</small></a>
                 </div>
                 <div class="h-100 d-inline-flex align-items-center mx-n2">
                     <a class="btn btn-square btn-link rounded-0 border-0 border-end border-secondary" href="https://www.facebook.com/share/1EdVYG5xV5/" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
@@ -106,7 +106,7 @@
                 <a href="gallery.html" class="nav-item nav-link">Gallery</a>
                 <a href="contact.html" class="nav-item nav-link">Contact</a>
             </div>
-            <a href="contact.html" class="btn btn-primary py-4 px-lg-5 d-none d-lg-block">Get Started<i class="fa fa-arrow-right ms-3"></i></a>
+            <a href="register.html" class="btn btn-primary py-4 px-lg-5 d-none d-lg-block">Register<i class="fa fa-arrow-right ms-3"></i></a>
         </div>
     </nav>
     <!-- Navbar End -->`
@@ -127,9 +127,10 @@
                     <h4 class="text-white mb-4">Get In Touch</h4>
                     <h2 class="text-primary mb-4"><i class="fa fa-graduation-cap text-white me-2"></i>EduDev Ghana</h2>
                     <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Accra, Ghana</p>
-                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>info@edudevcentre.com</p>
+                    <p class="mb-2"><i class="fa fa-phone me-3"></i>0241589479</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>edudevgh@gmail.com</p>
                     <p class="mb-2"><i class="fa fa-clock me-3"></i>Mon - Fri: 8:00 AM - 5:00 PM</p>
-                    <a href="https://wa.me/233209185848" target="_blank" class="btn btn-success btn-sm mt-2">
+                    <a href="https://wa.me/233241589479" target="_blank" class="btn btn-success btn-sm mt-2">
                         <i class="fab fa-whatsapp me-2"></i>Chat on WhatsApp
                     </a>
                 </div>
@@ -177,7 +178,7 @@
     class WhatsAppButton extends HTMLElement {
         connectedCallback(){
             this.innerHTML = `
-            <a href="https://wa.me/233209185848?text=Hello%20EduDev%20Ghana!%20I%20would%20like%20to%20inquire%20about%20your%20professional%20development%20programs." 
+            <a href="https://wa.me/233241589479?text=Hello%20EduDev%20Ghana!%20I%20would%20like%20to%20inquire%20about%20your%20professional%20development%20programs." 
                class="whatsapp-float" 
                target="_blank" 
                title="Chat with us on WhatsApp">

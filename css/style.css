@@ -4,6 +4,14 @@
     --secondary: #6c757d;
     --light: #f8f9fa;
     --dark: #0d3a5f;
+    
+    /* Override Bootstrap default green variables with blue */
+    --bs-primary: #1e5a9e;
+    --bs-primary-rgb: 30, 90, 158;
+    --bs-success: #1e5a9e;
+    --bs-success-rgb: 30, 90, 158;
+    --bs-link-color: #1e5a9e;
+    --bs-link-hover-color: #0d3a5f;
 }
 
 .py-6 {
@@ -617,4 +625,75 @@
         right: 20px;
         font-size: 26px;
     }
+}
+
+/* Override Bootstrap green classes to use blue theme */
+.btn-success,
+.bg-success,
+.text-success,
+.border-success {
+    background-color: var(--primary) !important;
+    border-color: var(--primary) !important;
+    color: #ffffff !important;
+}
+
+.btn-success:hover,
+.btn-success:focus,
+.btn-success:active {
+    background-color: var(--dark) !important;
+    border-color: var(--dark) !important;
+}
+
+.text-success {
+    background-color: transparent !important;
+    color: var(--primary) !important;
+}
+
+.btn-outline-success {
+    color: var(--primary) !important;
+    border-color: var(--primary) !important;
+    background-color: transparent !important;
+}
+
+.btn-outline-success:hover {
+    background-color: var(--primary) !important;
+    color: #ffffff !important;
+}
+
+/* Ensure primary buttons use blue */
+.btn-primary {
+    background-color: var(--primary) !important;
+    border-color: var(--primary) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: var(--dark) !important;
+    border-color: var(--dark) !important;
+}
+
+.btn-outline-primary {
+    color: var(--primary) !important;
+    border-color: var(--primary) !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary) !important;
+    border-color: var(--primary) !important;
+}
+
+/* Text primary color */
+.text-primary {
+    color: var(--primary) !important;
+}
+
+/* Background primary color */
+.bg-primary {
+    background-color: var(--primary) !important;
+}
+
+/* Border primary color */
+.border-primary {
+    border-color: var(--primary) !important;
 }

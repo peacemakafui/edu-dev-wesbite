@@ -28,7 +28,7 @@
     <link href="css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Template Stylesheet -->
-    <link href="css/style.css?v=3.0" rel="stylesheet">
+    <link href="css/style.css?v=4.0" rel="stylesheet">
 </head>
 
 <body>
@@ -62,294 +62,132 @@
     <div class="container-xxl py-6">
         <div class="container">
             <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
-                <h6 class="text-primary text-uppercase mb-2">Evaluation Tools</h6>
-                <h1 class="display-6 mb-4">Assessment & Evaluation Materials</h1>
-                <p>Access assessment tools, rubrics, and evaluation materials to support effective teaching and learning.</p>
+                <h6 class="text-primary text-uppercase mb-2">Checkpoint Assessments</h6>
+                <h1 class="display-6 mb-4">Assessment Materials & Past Papers</h1>
+                <p>Access comprehensive checkpoint assessments, past questions, and evaluation materials for various subjects and levels.</p>
             </div>
 
-            <!-- Assessment Types -->
-            <div class="row g-4 mb-5">
+            <!-- Embedded Google Drive Folder for Assessments -->
+            <div class="wow fadeInUp" data-wow-delay="0.2s">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h4 class="mb-0">Browse All Assessment Materials</h4>
+                            <a href="https://drive.google.com/drive/folders/1SQejcI-f2-SozGtIpTnfZFAPU6yOINSV" 
+                               target="_blank" 
+                               class="btn btn-sm btn-outline-primary">
+                                <i class="fa fa-external-link-alt me-2"></i>Open in Google Drive
+                            </a>
+                        </div>
+                        
+                        <!-- Embedded Drive Folder for Checkpoint -->
+                        <div class="ratio ratio-16x9" style="min-height: 600px;">
+                            <iframe src="https://drive.google.com/embeddedfolderview?id=1SQejcI-f2-SozGtIpTnfZFAPU6yOINSV#grid" 
+                                    style="border: 0; border-radius: 8px;" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Assessment Types Info -->
+            <div class="row g-4 mt-4">
                 <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="service-item bg-light overflow-hidden h-100 p-5">
-                        <div class="d-inline-block bg-primary text-white rounded-circle mb-4" style="width: 65px; height: 65px; display: flex; align-items: center; justify-content: center;">
+                    <div class="service-item bg-light overflow-hidden h-100 p-4 text-center">
+                        <div class="d-inline-block bg-primary text-white rounded-circle mb-3" style="width: 65px; height: 65px; display: flex; align-items: center; justify-content: center;">
+                            <i class="fa fa-file-alt fa-2x"></i>
+                        </div>
+                        <h5 class="mb-2">Past Papers</h5>
+                        <p class="mb-0 small">Previous checkpoint examination papers for practice and preparation</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="service-item bg-light overflow-hidden h-100 p-4 text-center">
+                        <div class="d-inline-block bg-primary text-white rounded-circle mb-3" style="width: 65px; height: 65px; display: flex; align-items: center; justify-content: center;">
                             <i class="fa fa-clipboard-check fa-2x"></i>
                         </div>
-                        <h5 class="mb-3">Formative Assessments</h5>
-                        <p class="mb-4">Ongoing assessment tools to monitor student progress and adjust instruction.</p>
-                        <a class="btn btn-sm btn-primary" href="#formative">View Materials</a>
+                        <h5 class="mb-2">Mark Schemes</h5>
+                        <p class="mb-0 small">Detailed marking schemes and examiner reports for accurate assessment</p>
                     </div>
                 </div>
 
                 <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="service-item bg-light overflow-hidden h-100 p-5">
-                        <div class="d-inline-block bg-primary text-white rounded-circle mb-4" style="width: 65px; height: 65px; display: flex; align-items: center; justify-content: center;">
-                            <i class="fa fa-tasks fa-2x"></i>
-                        </div>
-                        <h5 class="mb-3">Summative Assessments</h5>
-                        <p class="mb-4">End-of-unit and term assessments to evaluate overall student achievement.</p>
-                        <a class="btn btn-sm btn-primary" href="#summative">View Materials</a>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="service-item bg-light overflow-hidden h-100 p-5">
-                        <div class="d-inline-block bg-primary text-white rounded-circle mb-4" style="width: 65px; height: 65px; display: flex; align-items: center; justify-content: center;">
+                    <div class="service-item bg-light overflow-hidden h-100 p-4 text-center">
+                        <div class="d-inline-block bg-primary text-white rounded-circle mb-3" style="width: 65px; height: 65px; display: flex; align-items: center; justify-content: center;">
                             <i class="fa fa-star fa-2x"></i>
                         </div>
-                        <h5 class="mb-3">Rubrics & Criteria</h5>
-                        <p class="mb-4">Assessment rubrics and success criteria for objective evaluation.</p>
-                        <a class="btn btn-sm btn-primary" href="#rubrics">View Materials</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Formative Assessments -->
-            <div id="formative" class="mb-5">
-                <h3 class="mb-4 wow fadeInUp" data-wow-delay="0.1s">Formative Assessment Tools</h3>
-                <div class="row g-4">
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.2s">
-                        <div class="resource-item border p-4 h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="fa fa-file-pdf fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-1">Exit Ticket Templates</h5>
-                                    <small class="text-muted">PDF Document • 850 KB</small>
-                                </div>
-                            </div>
-                            <p class="mb-3">Quick assessment templates for daily lesson closure and understanding checks.</p>
-                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa fa-download me-2"></i>Download</a>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="resource-item border p-4 h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="fa fa-file-word fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-1">Observation Checklists</h5>
-                                    <small class="text-muted">Word Document • 420 KB</small>
-                                </div>
-                            </div>
-                            <p class="mb-3">Editable checklists for observing and recording student performance.</p>
-                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa fa-download me-2"></i>Download</a>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.4s">
-                        <div class="resource-item border p-4 h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="fa fa-file-pdf fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-1">Self-Assessment Tools</h5>
-                                    <small class="text-muted">PDF Document • 650 KB</small>
-                                </div>
-                            </div>
-                            <p class="mb-3">Student self-assessment forms to promote metacognition and reflection.</p>
-                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa fa-download me-2"></i>Download</a>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                        <div class="resource-item border p-4 h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="fa fa-file-excel fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-1">Progress Tracking Sheets</h5>
-                                    <small class="text-muted">Excel Spreadsheet • 380 KB</small>
-                                </div>
-                            </div>
-                            <p class="mb-3">Track individual and class progress throughout the learning cycle.</p>
-                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa fa-download me-2"></i>Download</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Summative Assessments -->
-            <div id="summative" class="mb-5">
-                <h3 class="mb-4 wow fadeInUp" data-wow-delay="0.1s">Summative Assessment Materials</h3>
-                <div class="row g-4">
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.2s">
-                        <div class="resource-item border p-4 h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="fa fa-file-pdf fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-1">Cambridge-Style Exam Papers</h5>
-                                    <small class="text-muted">PDF Document • 3.5 MB</small>
-                                </div>
-                            </div>
-                            <p class="mb-3">Sample exam papers aligned with Cambridge assessment formats.</p>
-                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa fa-download me-2"></i>Download</a>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="resource-item border p-4 h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="fa fa-file-pdf fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-1">IB Assessment Tasks</h5>
-                                    <small class="text-muted">PDF Document • 2.8 MB</small>
-                                </div>
-                            </div>
-                            <p class="mb-3">Authentic IB assessment tasks for various subject areas.</p>
-                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa fa-download me-2"></i>Download</a>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.4s">
-                        <div class="resource-item border p-4 h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="fa fa-file-word fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-1">Project Assessment Guidelines</h5>
-                                    <small class="text-muted">Word Document • 520 KB</small>
-                                </div>
-                            </div>
-                            <p class="mb-3">Guidelines and templates for evaluating student projects.</p>
-                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa fa-download me-2"></i>Download</a>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                        <div class="resource-item border p-4 h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="fa fa-file-pdf fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-1">Marking Schemes</h5>
-                                    <small class="text-muted">PDF Document • 1.9 MB</small>
-                                </div>
-                            </div>
-                            <p class="mb-3">Detailed marking schemes for objective and consistent grading.</p>
-                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa fa-download me-2"></i>Download</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Rubrics & Criteria -->
-            <div id="rubrics" class="mb-5">
-                <h3 class="mb-4 wow fadeInUp" data-wow-delay="0.1s">Rubrics & Success Criteria</h3>
-                <div class="row g-4">
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.2s">
-                        <div class="resource-item border p-4 h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="fa fa-file-excel fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-1">General Rubric Templates</h5>
-                                    <small class="text-muted">Excel Spreadsheet • 290 KB</small>
-                                </div>
-                            </div>
-                            <p class="mb-3">Customizable rubric templates for various assessment types.</p>
-                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa fa-download me-2"></i>Download</a>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="resource-item border p-4 h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="fa fa-file-pdf fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-1">Writing Assessment Rubrics</h5>
-                                    <small class="text-muted">PDF Document • 780 KB</small>
-                                </div>
-                            </div>
-                            <p class="mb-3">Comprehensive rubrics for evaluating different types of writing.</p>
-                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa fa-download me-2"></i>Download</a>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.4s">
-                        <div class="resource-item border p-4 h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="fa fa-file-pdf fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-1">Oral Presentation Rubrics</h5>
-                                    <small class="text-muted">PDF Document • 640 KB</small>
-                                </div>
-                            </div>
-                            <p class="mb-3">Assessment criteria for oral presentations and speaking activities.</p>
-                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa fa-download me-2"></i>Download</a>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                        <div class="resource-item border p-4 h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="fa fa-file-word fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-1">Group Work Assessment Tools</h5>
-                                    <small class="text-muted">Word Document • 450 KB</small>
-                                </div>
-                            </div>
-                            <p class="mb-3">Rubrics and peer assessment forms for collaborative work.</p>
-                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa fa-download me-2"></i>Download</a>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.6s">
-                        <div class="resource-item border p-4 h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="fa fa-file-pdf fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-1">Cambridge Criteria Descriptors</h5>
-                                    <small class="text-muted">PDF Document • 1.2 MB</small>
-                                </div>
-                            </div>
-                            <p class="mb-3">Official Cambridge assessment criteria and descriptors.</p>
-                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa fa-download me-2"></i>Download</a>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.7s">
-                        <div class="resource-item border p-4 h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="fa fa-file-pdf fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-1">IB Assessment Rubrics</h5>
-                                    <small class="text-muted">PDF Document • 1.5 MB</small>
-                                </div>
-                            </div>
-                            <p class="mb-3">IB-aligned rubrics for various programme assessments.</p>
-                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa fa-download me-2"></i>Download</a>
-                        </div>
+                        <h5 class="mb-2">Sample Questions</h5>
+                        <p class="mb-0 small">Practice questions and assessment samples across all subjects</p>
                     </div>
                 </div>
             </div>
 
             <!-- Assessment Guidelines -->
-            <div class="bg-light p-5 mb-5 wow fadeInUp" data-wow-delay="0.1s">
-                <h4 class="mb-3">Assessment Best Practices</h4>
+            <div class="bg-light p-5 mt-5 rounded wow fadeInUp" data-wow-delay="0.4s">
+                <h4 class="mb-4">Using Assessment Materials Effectively</h4>
                 <div class="row g-4">
                     <div class="col-md-6">
-                        <h6 class="text-primary mb-2"><i class="fa fa-check-circle me-2"></i>Fair & Consistent</h6>
-                        <p class="mb-0">Use clear criteria and rubrics to ensure objectivity and fairness in assessment.</p>
+                        <div class="d-flex align-items-start">
+                            <i class="fa fa-check-circle fa-2x text-primary me-3 mt-1"></i>
+                            <div>
+                                <h6>Regular Practice</h6>
+                                <p class="mb-0 small">Use past papers regularly to familiarize students with exam formats and question types.</p>
+                            </div>
+                        </div>
                     </div>
                     <div class="col-md-6">
-                        <h6 class="text-primary mb-2"><i class="fa fa-check-circle me-2"></i>Timely Feedback</h6>
-                        <p class="mb-0">Provide constructive feedback promptly to support student learning and growth.</p>
+                        <div class="d-flex align-items-start">
+                            <i class="fa fa-check-circle fa-2x text-primary me-3 mt-1"></i>
+                            <div>
+                                <h6>Timed Conditions</h6>
+                                <p class="mb-0 small">Practice under exam conditions to help students manage time effectively.</p>
+                            </div>
+                        </div>
                     </div>
                     <div class="col-md-6">
-                        <h6 class="text-primary mb-2"><i class="fa fa-check-circle me-2"></i>Varied Methods</h6>
-                        <p class="mb-0">Use multiple assessment types to capture different aspects of student learning.</p>
+                        <div class="d-flex align-items-start">
+                            <i class="fa fa-check-circle fa-2x text-primary me-3 mt-1"></i>
+                            <div>
+                                <h6>Review Mark Schemes</h6>
+                                <p class="mb-0 small">Study mark schemes to understand assessment criteria and expectations.</p>
+                            </div>
+                        </div>
                     </div>
                     <div class="col-md-6">
-                        <h6 class="text-primary mb-2"><i class="fa fa-check-circle me-2"></i>Aligned to Learning</h6>
-                        <p class="mb-0">Ensure assessments align with learning objectives and instructional activities.</p>
+                        <div class="d-flex align-items-start">
+                            <i class="fa fa-check-circle fa-2x text-primary me-3 mt-1"></i>
+                            <div>
+                                <h6>Identify Patterns</h6>
+                                <p class="mb-0 small">Analyze recurring themes and topics across multiple years of papers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Available Subjects Notice -->
+            <div class="alert alert-info mt-4 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="d-flex align-items-center">
+                    <i class="fa fa-info-circle fa-2x me-3"></i>
+                    <div>
+                        <h6 class="mb-1">Available Subjects</h6>
+                        <p class="mb-0 small">Assessment materials are organized by subject including: Mathematics, English, Sciences, Social Studies, ICT, and more. Browse the folders above to find materials for your specific subject area.</p>
                     </div>
                 </div>
             </div>
 
             <!-- Contact CTA -->
-            <div class="bg-primary text-white p-5 text-center wow fadeInUp" data-wow-delay="0.2s">
-                <h4 class="text-white mb-3">Need Custom Assessment Materials?</h4>
-                <p class="text-white mb-4">Our team can help develop customized assessment tools tailored to your specific needs.</p>
+            <div class="bg-primary text-white p-5 mt-4 text-center rounded wow fadeInUp" data-wow-delay="0.6s">
+                <h4 class="text-white mb-3">Need Specific Assessment Materials?</h4>
+                <p class="text-white mb-4">Can't find what you're looking for? Contact us and we'll help you access the specific assessment materials you need.</p>
                 <div class="row g-3 justify-content-center">
-                    <div class="col-md-4">
+                    <div class="col-md-3">
                         <a href="contact.html" class="btn btn-light py-3 px-5 w-100">Contact Us</a>
                     </div>
-                    <div class="col-md-4">
-                        <a href="https://wa.me/233209185848" target="_blank" class="btn btn-success py-3 px-5 w-100">
+                    <div class="col-md-3">
+                        <a href="https://wa.me/233241589479" target="_blank" class="btn btn-success py-3 px-5 w-100">
                             <i class="fab fa-whatsapp me-2"></i>WhatsApp
                         </a>
                     </div>
